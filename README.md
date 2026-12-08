@@ -436,7 +436,7 @@ requests to retrieve data from a lower-level source.
 
 ---
 
-## 12. Learning Outcomes
+## 11. Learning Outcomes
 
 By exploring this project, developers can understand:
 
@@ -452,8 +452,17 @@ By exploring this project, developers can understand:
 
 ---
 
+## 12. SonarCloud Integration
 
-## 14. Conclusion
+SonarCloud Project Link : https://sonarcloud.io/project/overview?id=prtkcse_multilevel-cache-caffeine-redis-springboot
+
+SonarCloud Project Screenshot :
+
+<img width="874" height="465" alt="image" src="https://github.com/user-attachments/assets/4369b556-15a7-46d8-a3f9-3d06945a8382" />
+
+
+
+## 13. Conclusion
 
 CacheSphere demonstrates a practical multi-level caching
 architecture using Spring Boot, Caffeine, Redis, and MySQL.
